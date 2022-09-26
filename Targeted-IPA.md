@@ -4,6 +4,7 @@ When the IDSL.IPA performance on a specific set of peaks (***m/z***-**RT**) or f
 	## To plot EICs of an IDSL.IPA peaklist
 	peaklist <- IDSL.IPA::loadRdata("/////peaklist_003.mzML.Rdata") ## To load IPA peaklist
 	##
+	spreadsheet <- "//////IPA_parameters.xlsx"
 	PARAM_targeted <- data.frame(readxl::read_xlsx(spreadsheet, sheet = "IPA_targeted")) # You still need to read the IPA_targeted tab to extract search parameters
 	PARAM_targeted[3, 4] <- "003.mzML" # You may also change the mass spectrometry file for loop analyses
 	##
