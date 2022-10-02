@@ -1,1 +1,1 @@
-<img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/nIsoPair_RCS/nIsoPair_RCS.PNG?raw=true' width="1000px" align="center" />
+<img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/nIsoPair_RCS/nIsoPair_RCS.png?raw=true' width="1000px" align="center" />
