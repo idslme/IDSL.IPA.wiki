@@ -1,0 +1,1 @@
+<img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/missing_scans/missing_scans.png?raw=true' width="1000px" align="center" />
