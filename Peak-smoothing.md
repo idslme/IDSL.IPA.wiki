@@ -1,0 +1,1 @@
+<img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/peak_smoothing/peak_smoothing.PNG?raw=true' width="1000px" align="center" />
