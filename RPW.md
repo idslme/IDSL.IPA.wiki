@@ -1,1 +1,1 @@
-<img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/RPW/RPW.png?raw=true' width="1000px" align="center" />
+<img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/RPW/RPW.PNG?raw=true' width="1000px" align="center" />
