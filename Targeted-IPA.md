@@ -14,6 +14,7 @@ The `IPA_Workflow` function generally is adequate to run targeted IPA analyses t
 	## You still need to read the IPA_targeted tab to extract search parameters
 	spreadsheet <- "//////IPA_parameters.xlsx"
 	PARAM_targeted <- data.frame(readxl::read_xlsx(spreadsheet, sheet = "IPA_targeted"))
+	output_folder <- "//////output_folder"
 	##
 	hrms_file_name <- c("003.mzML") # You may also change the mass spectrometry file for loop analyses
 	##
@@ -22,7 +23,7 @@ The `IPA_Workflow` function generally is adequate to run targeted IPA analyses t
 	  peaklist <- IDSL.IPA::loadRdata(paste0("/////peaklist_", file_name, ".Rdata")) ## To load IPA peaklist
 	  ##
 	  PARAM_targeted[3, 4] <- hrms_file_name
-	  PARAM_targeted[3, 6] <- paste0(PARAM_targeted[3, 6], "/", file_name) # In case, you want to keep EICs of peaklists in separate directories
+	  PARAM_targeted[3, 6] <- paste0(output_folder, "/", file_name) # In case, you want to keep EICs of peaklists in separate directories
 	  ##
 	  mzCandidate <- peaklist[, 8]
 	  rtCandidate <- peaklist[, 3]
