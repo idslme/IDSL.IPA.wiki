@@ -1,4 +1,4 @@
-When the IDSL.IPA performance on a specific set of peaks (***m/z***-**RT**) or extracted ion chromatograms (EICs) are required, PARAM0001-4 in the [IPA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.IPA/main/IPA_parameters.xlsx) should be selected *NO*, and only PARAM0005 selected *YES*. Next, the **IPA_targeted** tab should be filled accordingly to feed the `IPA_Workflow` function as shown below:
+When the visual performance of IDSL.IPA on a specific set of peaks (***m/z***-**RT**) or extracted ion chromatograms (EICs) are required, PARAM0001-4 in the [IPA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.IPA/main/IPA_parameters.xlsx) should be selected *NO*, and only PARAM0005 should be selected *YES*. Next, the **IPA_targeted** tab should be filled accordingly to feed the `IPA_Workflow` function as shown below:
 
 	IPA_Workflow("Address of the IPA parameter spreadsheet")
 	
@@ -7,7 +7,7 @@ An example of EIC with a summary of chromatographic properties is shown below an
 <img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/IPA_targeted/IPA_EIC_003.mzML_178_261.63354_3.22.png?raw=true' width="800px" align="center" />
 
 ##
-The `IPA_Workflow` function generally is adequate to run targeted IPA analyses through the `IPA_TargetedAnalysis` function. However, when there are many targeted ***m/z***-**RT** candidates, the spreadsheet may now allow including all candidate ***m/z***-**RT** pairs in `PARAM_MZ` and `PARAM_RT` cells in the **IPA_targeted** tab of the [IPA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.IPA/main/IPA_parameters.xlsx); therefore, we suggest to use below method.
+The `IPA_Workflow` function generally is adequate to run targeted IPA analyses through calling the `IPA_TargetedAnalysis` function from the IPA parameter spreadsheet. However, when there are many targeted ***m/z***-**RT** candidates, the spreadsheet may now allow including all candidate ***m/z***-**RT** pairs in `PARAM_MZ` and `PARAM_RT` cells in the **IPA_targeted** tab of the [IPA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.IPA/main/IPA_parameters.xlsx); therefore, we suggest to use below method.
 
 	## Example
 	## To plot EICs of IDSL.IPA peaklists
