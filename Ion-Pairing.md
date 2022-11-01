@@ -1,4 +1,3 @@
-## Ion Pairing
 The ion pairing approach embedded in the IDSL.IPA allows to significantly decrease the number of candidate m/z for chromatography analysis and accelerate the workflow. The noise level prior to ion pairing is only applied to the most abundant ions in individual chromatogram scans. By default, IDSL.IPA screens for carbon-related isotopologues (&Delta;C = <sup>13</sup>C - <sup>12</sup>C = 1.003354835336 Da) since carbon-containing compounds are targeted almost in the entire mass spectrometry analyses.
 
 
