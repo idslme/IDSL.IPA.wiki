@@ -1,1 +1,3 @@
+Missing scans are usually seen for the low-abundant peaks when some chromatogram scans do not include the raw m/z values and break points appear on the chromatogram. This option embedded in the IDSL.IPA workflow is beneficial to screen for low abundant peaks with a condition to minimize false positive detections.
+
 <img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/missing_scans/missing_scans.png?raw=true' width="1000px" align="center" />
