@@ -1,6 +1,6 @@
 We incorporate two parallelization modes in the IDSL ensemble software packages to process data in the fastest method.
 
-## <img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/sample_mode_vs_peak_mode/sample_mode_vs_peak_mode.png' align="right" />
+## <img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/sample_mode_vs_peak_mode/sample_mode_vs_peak_mode.png?raw=true' align="right" />
 
 ## Peak Mode
 In this approach the processing function is parallelized for the peaks in one sample which results with faster processing speed for individual sample. This approach is suggested for when a few numbers of samples are processed.
