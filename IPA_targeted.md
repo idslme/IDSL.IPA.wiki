@@ -1,4 +1,4 @@
-When the visual performance of IDSL.IPA on a specific set of peaks (***m/z***-**RT**) or extracted ion chromatograms (EICs) are required, PARAM0001-4 in the [IPA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.IPA/main/IPA_parameters.xlsx) should be selected *NO*, and only PARAM0005 should be selected *YES*. Next, the **IPA_targeted** tab should be filled accordingly to feed the `IPA_workflow` function as shown below:
+When the visual performance of IDSL.IPA on a specific set of peaks (***m/z***-**RT**) or extracted ion chromatograms (EICs) are required, PARAM0001-4 in the [IPA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.IPA/main/IPA_parameters.xlsx) should be selected *NO*, and only PARAM0005 should be selected *YES*. Next, the `IPA_targeted` tab should be filled accordingly to feed the **`IPA_workflow`** function as shown below:
 
 	IPA_workflow("Address of the IPA parameter spreadsheet")
 	
@@ -31,7 +31,7 @@ An online example to run targeted workflow through the IDSL.IPA workflow is illu
 
 
 ##
-The `IPA_workflow` function generally is adequate to run targeted IPA analyses through calling the `IPA_targeted` function from the IPA parameter spreadsheet. However, when there are many targeted ***m/z***-**RT** candidates, the spreadsheet may now allow including all candidate ***m/z***-**RT** pairs in `PARAM_MZ` and `PARAM_RT` cells in the **IPA_targeted** tab of the [IPA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.IPA/main/IPA_parameters.xlsx); therefore, we suggest to use below method.
+The `IPA_workflow` function generally is adequate to run targeted IPA analyses through calling the `IPA_targeted` function from the IPA parameter spreadsheet. However, when there are many targeted ***m/z***-**RT** candidates, the spreadsheet may allow including all candidate ***m/z***-**RT** pairs in `PARAM_MZ` and `PARAM_RT` cells in the **IPA_targeted** tab of the [IPA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.IPA/main/IPA_parameters.xlsx); therefore, we suggest to use below method.
 
 	
 	library(IDSL.IPA)
