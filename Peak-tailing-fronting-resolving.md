@@ -7,5 +7,6 @@ In the [IPA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL
 
 
 ## Example
-IDSL.IPA defines peak boundaries using local minima on the chromatogram.
+The IDSL.IPA method utilizes local minima on the chromatogram to define peak boundaries.
+
 <img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/Peak_tailing_fronting_resolving/ex_Peak_tailing_fronting_resolving.PNG?raw=true' width="1000px" align="center" />

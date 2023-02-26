@@ -1,3 +1,3 @@
-To develop a more accurate and reproducible baseline, extra scans from both sides should be included in the chromatogram construction. Greater numbers result with more consistent baselines at the expense of more computational burdens.
+Including extra scans from both sides of a chromatogram can result in a more accurate and reproducible baseline which depends on scatterness of local minima of the chromatogram. This approach ensures that the baseline is constructed using a sufficient number of data points, which can improve its reliability and consistency. However, it's important to note that including more scans can also increase the computational burden.
 
 <img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/extra_scans/extra_scans.PNG?raw=true' width="1000px" align="center" />
