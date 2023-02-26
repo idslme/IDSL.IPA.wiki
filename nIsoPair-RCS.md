@@ -1,6 +1,6 @@
 When a carbon-containing compound is analyzed using mass spectrometry, the instrument will detect both the <sup>12</sup>C and <sup>13</sup>C isotopologue signatures of the carbon-containing compounds. The number of scans with confirmed <sup>12</sup>C/<sup>13</sup>C isotopologue pairs within a chromatography peak (**nIsoPair**) can be used to assess the peak quality and to ensure that the carbon-containing compounds are being analyzed.
 
-<img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/**nIsoPair**_RCS/**nIsoPair**_RCS.png?raw=true' width="1000px" align="center" />
+<img src='https://github.com/idslme/IDSL.IPA/blob/main/IPA_educational_files/nIsoPair_RCS/nIsoPair_RCS.png?raw=true' width="1000px" align="center" />
 
 ## Number of scans with ion pairs (nIsoPair)
 **nIsoPair** is metric suggested by IDSL.IPA to assess the quality of chromatographic peaks in peak-picking analysis. The value of **nIsoPair** represents the number of detected scans within a peak that correspond to the expected isotopic ratio of an organic compound. Greater **nIsoPair** values indicate that there is greater confidence that the peak corresponds to an organic compound and that the chromatographic separation is of high quality. Therefore, **nIsoPair** is an important factor to distinguish "true" peaks from those that may be due to noise or other factors.
