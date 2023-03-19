@@ -9,4 +9,4 @@ In this approach the processing function is parallelized for the peaks in one sa
 In this approach the processing function is parallelized across the entire sample which results with faster processing speed for the entire batch. This approach is suggested for large scale samples.
 
 ## parallelization limits
-[**FSDB**](https://github.com/idslme/IDSL.FSA/wiki/Fragmentation-Spectra-DataBase-(FSDB)) and [**IPDB**](https://github.com/idslme/IDSL.UFA/wiki/Isotopic-Profile-DataBase-(IPDB)) objects may occupy a big portion of RAM memories; therefore, you should select number of processing threads according to the memory limit of your processing station before using these big objects.
+[**FSDB**](https://github.com/idslme/IDSL.FSA/wiki/Fragmentation-Spectra-DataBase-(FSDB)) and [**IPDB**](https://github.com/idslme/IDSL.UFA/wiki/Isotopic-Profile-DataBase-(IPDB)) objects may occupy large portions of RAM memories; therefore, you should select number of processing threads according to the memory limit of your processing station before using these big objects.
